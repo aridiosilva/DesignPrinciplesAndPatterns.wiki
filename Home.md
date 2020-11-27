@@ -1,8 +1,6 @@
 # Design Principles And Patterns wiki
 
-"...the only software documentation that actually seems to satisfy the criteria of an engeneering design is the source code listings" - Jack Reevis
-
-- Transitive dependencies: area a violation of the general principle of that software entities should not depend on things they don´t directly use;
+"The only software documentation that actually seems to satisfy the criteria of an engeneering design is the source code listings" - Jack Reevis
 
 ## SOLID Principles
 
@@ -35,5 +33,17 @@ Software systems to be easy to change, hey must be designed to allow the behavio
 - A software artifact should be open extension but closed for modification;
 - the goal of OCP is to mmake the system easy ti extend without incurring a high impact of change
 - This goal is accomplished by partitioning the system into compoenents, and arranging thos components into a dependency hierarchy that protects higher-level components from changes in lower-level components;
+
+### LSP - Liskov Substitution Principle
+
+To build software systems from interchangeable parts, those parts must adhere to a contract that allows those parts to be substituted one for another.
+
+ISP - Interface Segregation Principle
+
+Avoid depending on things that you don´t use.
+
+DIP - Dependency Inversion Principle
+
+The code that implement high-level policy should not depend on the code that implements low-level details. Rather, details should depend on policies.
 
 
