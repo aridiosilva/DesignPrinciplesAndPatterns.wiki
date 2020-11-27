@@ -5,6 +5,7 @@
 ### SRP - Single Responsability Principle
 
 - One class shoudl have one and only one responsability over the application´s functionality;
+- We should write, change and maintain a class only for one purpose;
 - A module should have one, and only one, reason to change;
 - A module should be responsible to one, only one, user or stakeholder;
 - A module should be responsible to one, and only one, actor;
