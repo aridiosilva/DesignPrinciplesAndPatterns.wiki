@@ -2,6 +2,10 @@
 
 "The only software documentation that actually seems to satisfy the criteria of an engeneering design is the source code listings" - Jack Reevis
 
+## COHESION
+
+Is the force thad binds together the code responsible to a single actor.
+
 ## SOLID Principles
 
 The text in this Wiki is writeen based on the following Books:
