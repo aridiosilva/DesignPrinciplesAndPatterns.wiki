@@ -30,10 +30,8 @@ Each software module has one, and only one reason to change.
 
 Software systems to be easy to change, hey must be designed to allow the behavior of those systems to be changing by adding new code, rather than changinh existing one.
 
-The OCP is the driving forces behind the architecture of systems" (Uncle Bob C. Martin)
-
-If a component A should be protected from changes in component B, then component B should depend on component A (
-
+- The OCP is the driving forces behind the architecture of systems" (Uncle Bob C. Martin)
+- If a component A should be protected from changes in component B, then component B should depend on component A (
 - A software artifact should be open extension but closed for modification;
 - the goal of OCP is to mmake the system easy ti extend without incurring a high impact of change
 - This goal is accomplished by partitioning the system into compoenents, and arranging thos components into a dependency hierarchy that protects higher-level components from changes in lower-level components;
