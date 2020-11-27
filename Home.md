@@ -38,11 +38,11 @@ Software systems to be easy to change, hey must be designed to allow the behavio
 
 To build software systems from interchangeable parts, those parts must adhere to a contract that allows those parts to be substituted one for another.
 
-ISP - Interface Segregation Principle
+### ISP - Interface Segregation Principle
 
 Avoid depending on things that you don´t use.
 
-DIP - Dependency Inversion Principle
+### DIP - Dependency Inversion Principle
 
 The code that implement high-level policy should not depend on the code that implements low-level details. Rather, details should depend on policies.
 
