@@ -15,7 +15,7 @@ The text in this Wiki is writeen based on the following Books:
 
 ### SRP - Single Responsability Principle
 
-Each software module has one, and only one reason to change.
+A classe should have one, and only one, reason to change. In the context of the SRP, a responsability is "a reason to change". If there are more than one motive for changing a class, then that class has more than one responsability, in this case is violating the SRP Principle.
 
 - One class shoudl have one and only one responsability over the application´s functionality;
 - We should write, change and maintain a class only for one purpose;
