@@ -43,6 +43,8 @@ Software systems to be easy to change, hey must be designed to allow the behavio
 To build software systems from interchangeable parts, those parts must adhere to a contract that allows those parts to be substituted one for another.
 
 -  Derived classes must be substitutable for their base classes.
+- Supposing object S is a subtype of object T, then objects of type T may be replaced with objects of type S without altering any of the desirable properties of T.
+
 
 ### ISP - Interface Segregation Principle
 
@@ -55,6 +57,5 @@ Avoid depending on things that you don´t use.
 The code that implement high-level policy should not depend on the code that implements low-level details. Rather, details should depend on policies.
 
 - Depend on abstraction, not on concretion.
-
 
 
