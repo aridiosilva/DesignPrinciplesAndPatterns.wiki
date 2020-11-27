@@ -1,8 +1,19 @@
-# DesignPrinciplesAndPatterns wiki
+# Design Principles And Patterns wiki
+
+"...the only software documentation that actually seems to satisfy the criteria of an engeneering design is the source code listings" - Jack Reevis
+
+- Transitive dependencies: area a violation of the general principle of that software entities should not depend on things they don´t directly use;
 
 ## SOLID Principles
 
+The text in this Wiki is writeen based on the following Books:
+
+- Book Agile Software Development: Principles, Patterns, and Practices by Uncle Bob C. Martin and published in 2002
+- Book Clean Architecture - A Handbook of Agile Software Craftsmanship by Uncle Bob C. Marting and published in 2017
+
 ### SRP - Single Responsability Principle
+
+Each software module has one, and only one reason to change.
 
 - One class shoudl have one and only one responsability over the application´s functionality;
 - We should write, change and maintain a class only for one purpose;
@@ -14,5 +25,17 @@
 - Cohesion is the force thar binds together the code responsible to a single actor;
 - Single Responsability is about methods and classes. At the component level it becomes the COMMON CLOSURE PATTERN;
 - We should design each class to attend just only one actor - this way we can be sure that we are not violating the SRP Principle;
+
+### OCP - Open-Closed Principle
+
+Software systems to be easy to change, hey must be designed to allow the behavior of those systems to be changing by adding new code, rather than changinh existing one.
+
+The OCP is the driving forces behind the architecture of systems" (Uncle Bob C. Martin)
+
+If a component A should be protected from changes in component B, then component B should depend on component A (
+
+- A software artifact should be open extension but closed for modification;
+- the goal of OCP is to mmake the system easy ti extend without incurring a high impact of change
+- This goal is accomplished by partitioning the system into compoenents, and arranging thos components into a dependency hierarchy that protects higher-level components from changes in lower-level components;
 
 
