@@ -58,7 +58,8 @@ Software systems to be easy to change, hey must be designed to allow the behavio
 
 To build software systems from interchangeable parts, those parts must adhere to a contract that allows those parts to be substituted one for another.
 
--  Derived classes must be substitutable for their base classes.
+- Derived classes must be substitutable for their base classes.
+- Subtypers must be substitutable for their base types.
 - Supposing object S is a subtype of object T, then objects of type T may be replaced with objects of type S without altering any of the desirable properties of T.
 
 
