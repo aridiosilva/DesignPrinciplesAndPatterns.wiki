@@ -89,4 +89,4 @@ The code that implement high-level policy should not depend on the code that imp
 
 # Classification of Programming Languages
 
-![classification]()
+![classification](https://github.com/aridiosilva/TDD_ITA/blob/main/DynamicxStatic%20x%20Strng%20x%20Waek%20-%20classification%20of%20programming%20languages.png)
