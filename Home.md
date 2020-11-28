@@ -87,6 +87,17 @@ The code that implement high-level policy should not depend on the code that imp
 
 - Depend on abstraction, not on concretion.
 
+# Component Cohesion Principles
+
+Which classes belong in which components? This is an important decision, and requires guidamce from good software engineering principles. So, the three principle that helps this decision are:
+
+- REP - Reuse/Release Equivalence Principle
+- CCP - Common Closure Principle
+- CRP - Common Reuse Principle
+
+
+
+
 # Classification of Programming Languages
 
 ![classification](https://github.com/aridiosilva/TDD_ITA/blob/main/DynamicxStatic%20x%20Strng%20x%20Waek%20-%20classification%20of%20programming%20languages.png)
