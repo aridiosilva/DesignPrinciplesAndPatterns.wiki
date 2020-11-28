@@ -6,6 +6,20 @@
 
 Is the force thad binds together the code responsible to a single actor.
 
+## Summary of the Principles of Object-Oriented Design
+
+- ***SRP - Single Responsability Principle***  -  A class should have only one reason to change
+- ***OCP - Open-Closed Principle*** - Classes should be open for extension, but closed for modification
+- ***LSP - Liskov Substitution Principle*** - Subtypes must be substitutable for their base types
+- ***ISP - Interface Segregation Principle*** - Clients should not be forced to depend upon methods that they do no use. Interfaces belong to clients, not do hierarchies.
+- ***DIP - Depedency Inversion Principle*** - Abstractions should not depend upon details. Details should depend upon abstractions.
+- ***REP - Release - Reuse Equivalency Principle*** - The granule of reuse is the granule of release
+- ***CCP - Common Closure Principle*** - The classes in a package should be closed together against the same kinds of changes. A change that affects a closed package affects all the classes in that package no other packages.
+- ***CRP - Common Reuse Principle*** - The classes in a package are reused together. If you reuse one of tge classes in a package, you reuse them all.
+- ***ADP - Acyclic Deependencies Principle*** - Allow no cycles in the package dependency graph.
+- ***SDP Stable Dependencies Principle*** - Depend in the direction of stability.
+- ***SAP - Stable Abstraction Principle*** - A package should be as abstract as it is stable.
+ 
 ## SOLID Principles
 
 The text in this Wiki is writeen based on the following Books:
