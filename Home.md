@@ -89,6 +89,8 @@ Avoid depending on things that you don´t use.
 
 - Make fine-grained interfaces that are client specific.
 
+- The ISP guides us to create many small interfaces with coherent functionalities instead of a few big interfaces with lots of different methods. When we apply the ISP, class and their dependencies communicate using focused interfaces, minimizing dependencies. Smaller interfaces are easier to implement, improving flexibility and the possibility of reuse.
+
 ### DIP - Dependency Inversion Principle
 
 The code that implement high-level policy should not depend on the code that implements low-level details. Rather, details should depend on policies.
