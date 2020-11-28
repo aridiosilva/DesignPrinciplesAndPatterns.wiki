@@ -68,69 +68,11 @@ The Liskov Substitution Principle (LSP) is a concept in Object Oriented Programm
 
 In dynamic languages like Ruby, the Liskov principle (LSP) works slightly differently because Ruby less rigidly enforces how types work (so-called “Duck Typing”) as opposed to a language like Java, where type safety is enforced by the compiler. This means that LSP winds up applying more to the messages an object responds to rather than its type.
 
-Imagine a situation like this:
-
-class Person
-  def talk(words:)
-    words
-  end
-end
-
-class Politician < Person
-  def talk
-    "Empty promises" 
-  end
-end
-
-According to LSP the following should both work
-
-class HonestPerson < Person
-  def talk_honestly
-    talk(words: "Talking honestly")
-  end
-end
-
-class HonestPerson < Politician
-  def talk_honestly
-    talk(words: "Talking honestly")
-  end
-end
-
-But this will never work because Politician has corrupted the behaviour of the Person class. So an HonestPerson can no longer be a Politician. The Politician class is clearly breaking the Liskov substitution principle because it is modifying the person’s behaviour and as a consequence Person is no longer substitutable by a Politician. The talk method was originally defined in the Person class and according to LSP, derived classes should never change the parent class’ behaviour. Because Politician has changed the behaviour of the talk method, when inheriting from Politician, HonestPerson can no longer call the talk method in the same way he did when inheriting from Person class. The second call (inheriting from Politician) in this particular case, will even cause an error because the talk method defined in Politician class does not accept any arguments. If you need to change the parent behaviour, this is a clear sign that this behavior is more likely in the wrong abstraction and you should consider moving it somewhere else.
-
-We should remember that inheritance should be used for specialization. Specialization means creating new subclasses from an existing class so the subclasses can share some behaviour. With this in mind, let’s fix the previous example. I know that is very difficult to fix a politician, but I’m going to do my best to achieve the impossible.
-
-class Person
-  def talk(words:)
-    words
-  end
-end
-
-class Politician < Person
-  def empty_promises
-    talk(words: "Empty promises")
-  end
-end
-
-So now the following will work:
-
-class HonestPerson < Person
-  def talk_honestly
-    talk(words: "Talking honestly")
-  end
-end
-
-class HonestPerson < Politician
-  def talk_honestly
-    talk(words: "Talking honestly")
-  end
-end
-
-The new implementation of Politician now respects the Person interface. The LSP is no longer violated, and as a consequence the Politician class is no longer breaking LSP so he can now behave like a Person. We can now interchange both classes without breaking any existing functionality.
+We should remember that inheritance should be used for specialization. Specialization means creating new subclasses from an existing class so the subclasses can share some behaviour. 
 
 Final thoughts
 
-A Politician would do anything to keep lying to us, and even if we try really hard, they will find a way to keep lying. All jokes aside though, the first consequence of not using LSP is that class hierarchies become a mess. If the class hierarchy grows, it will become more and more complicated to know about the behaviour of the child classes. Secondly, unit tests for the superclass would never succeed for the subclass. The code that uses your type will have to have explicit knowledge of the internal workings of derived types to treat them differently. This tightly couples your code and generally makes the implementation harder to use consistently, and also more difficult to change. In the worst case scenario, LSP violations will introduce bugs in your system because you can’t rely anymore in derived classes. LSP is very easy to break if we don’t pay attention to our derived classes, and this can cause a lot of trouble in the feature. As we can see, there are plenty of things that can go wrong when breaking the LSP, so pay attention to your derived classes and try to avoid breaking the LSP.
+The first consequence of not using LSP is that class hierarchies become a mess. If the class hierarchy grows, it will become more and more complicated to know about the behaviour of the child classes. Secondly, unit tests for the superclass would never succeed for the subclass. The code that uses your type will have to have explicit knowledge of the internal workings of derived types to treat them differently. This tightly couples your code and generally makes the implementation harder to use consistently, and also more difficult to change. In the worst case scenario, LSP violations will introduce bugs in your system because you can’t rely anymore in derived classes. LSP is very easy to break if we don’t pay attention to our derived classes, and this can cause a lot of trouble in the feature. As we can see, there are plenty of things that can go wrong when breaking the LSP, so pay attention to your derived classes and try to avoid breaking the LSP.
 
 
 ### ISP - Interface Segregation Principle
