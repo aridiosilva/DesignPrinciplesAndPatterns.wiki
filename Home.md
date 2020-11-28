@@ -87,4 +87,6 @@ The code that implement high-level policy should not depend on the code that imp
 
 - Depend on abstraction, not on concretion.
 
+# Classification of Programming Languages
 
+![classification]()
