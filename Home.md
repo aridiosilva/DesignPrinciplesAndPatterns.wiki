@@ -2,19 +2,35 @@
 
 "The only software documentation that actually seems to satisfy the criteria of an engeneering design is the source code listings" - Jack Reevis
 
+## UML Relationships among Classes
+
+- Association
+- Inheritance
+- Dependency (Composition)
+
 ## COHESION
 
 - Is the force thad binds together the code responsible to a single actor.
-- How related the functions within a single module are.
-- High Cohesion is the goal in design of classes, modules and other software artifacts
+- Is a measure of how related the functions within a single module are.
+- Refers to the degree to which the elements of a module belong together.
+- Is a measure of how strongly-related or focused the responsabilities of a single module are.
+- High Cohesion is the goal in design of classes, modules and other software artifacts.
 - Low Cohesion is bad practice in design of classes, modules and other software artifacts.
 
-## COUPLING
+## COUPLING or DEPENDENCY
 
 - Refers to the interdependencies between software artifacts
+- Is the degree to which each module relies on each one of the the modules.
 - High coupling means several dependencies between software artifacts and it is a ba practice of design
 - Low Coupling means small dependencies and this is the goal in the design of software artifacts
 
+## Summary of Good Practices of Design
+
+- KISS - Keep it Simple
+- DRY - Don´t Repeat Yourself
+- TDA - Tell Don´t Ask
+- LoD - Law of Demeter - Each Unit Should have only limited knowledge about other units 
+- YAGNI - You aren´t gonna need it
 
 ## Summary of the Principles of Object-Oriented Design
 
