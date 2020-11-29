@@ -109,8 +109,9 @@ The first consequence of not using LSP is that class hierarchies become a mess. 
 
 ### ISP - Interface Segregation Principle
 
-Avoid depending on things that you don´t use.
+The ISP states that no cliente should be forced to depend on methods it does not use.
 
+- Avoid depending on things that you don´t use.
 - Make fine-grained interfaces that are client specific.
 
 - The ISP guides us to create many small interfaces with coherent functionalities instead of a few big interfaces with lots of different methods. When we apply the ISP, class and their dependencies communicate using focused interfaces, minimizing dependencies. Smaller interfaces are easier to implement, improving flexibility and the possibility of reuse.
