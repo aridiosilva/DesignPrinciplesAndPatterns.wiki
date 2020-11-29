@@ -4,7 +4,17 @@
 
 ## COHESION
 
-Is the force thad binds together the code responsible to a single actor.
+- Is the force thad binds together the code responsible to a single actor.
+- How related the functions within a single module are.
+- High Cohesion is the goal in design of classes, modules and other software artifacts
+- Low Cohesion is bad practice in design of classes, modules and other software artifacts.
+
+## COUPLING
+
+- Refers to the interdependencies between software artifacts
+- High coupling means several dependencies between software artifacts and it is a ba practice of design
+- Low Coupling means small dependencies and this is the goal in the design of software artifacts
+
 
 ## Summary of the Principles of Object-Oriented Design
 
